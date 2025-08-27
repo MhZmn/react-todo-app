@@ -50,7 +50,7 @@ export default function App() {
       </ul>
 
       <div id="new-todo-form">
-        <label for="todo-input">New Todo</label>
+        <label htmlFor="todo-input">New Todo</label>
         <input
           type="text"
           id="todo-input"
